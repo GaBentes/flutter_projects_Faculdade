@@ -1,0 +1,43 @@
+Criação da classe Item
+Criei uma classe nomeada Item para criar os aributos
+necessarios dos itens a serem registrados no controle
+da papelaria
+
+Classe TelaMaterial:
+Criei uma classe Tela material que funciona como a
+tela principal do aplicativo, ela é umaStatefulWidget
+pois os dados podem mudar durante a execuução
+
+Dentro da classe TelaMaterialState eu criei os
+controladores que acessam o texto digitado pelo
+usuario para todos os atributos necessarios.
+Também criei uma lista vazia para receber os itens
+criados.
+
+qte e total servem como um contador para a quantidade
+total de itens incluidos.
+mensagem receberá os status de cada etapa executada
+
+Indo para as funções, criei a adicionar item que pega
+os valores dos campos, converte a quantidade para 
+inteiro e faz as validações. 
+
+A Primeira validação ocorre fora do setState e pega
+o código do item a ser inserido atualmente e compara
+se o codigo já existe.
+
+Já dentro do setState ocorre as validações para impedir
+itens vazios ou uma quantidade menor ou igual a zero e 
+fazer a validação do código, se tudo estiver certo, 
+a classe Item é chamada, o item é criado e adicionado
+na lista. O total de itens também é calculado nesse
+momento.
+
+A função excluir item utiliza um setState para remover
+um item da lista, já atualizando a quantidade final
+
+
+
+
+
+
